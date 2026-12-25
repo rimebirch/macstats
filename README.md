@@ -1,14 +1,8 @@
-<h1 align="center">MacStats</h1>
+## MacStats
 
-<p align="center">
-  <strong>Lighter. Faster. Simpler.</strong>
-</p>
+<img src="assets/Screenshot_MacStats.png" alt="MacStats" width="600">
 
-<p align="center">
-  <img src="assets/Screenshot_MacStats.png" alt="MacStats" width="600">
-</p>
-
-Lighter. Faster. Simpler.
+### Lighter. Faster. Simpler.
 
 MacStats is a native macOS menu bar system monitor designed for simplicity, speed, and minimal resource usage.
 
@@ -20,3 +14,18 @@ Keep an eye on your CPU, memory, disk, and network activity through a compact Li
 - Minimal — One Swift file. Zero third-party dependencies. No unnecessary features.
 Everything you need at a glance. Nothing in your way.
 
+### Build from Source
+
+#### Requirements
+- macOS 26.0 or later
+- Xcode Command Line Tools (with Swift 6 support)
+
+#### Build & Run
+```bash
+
+git clone https://github.com/rimebirch/macstats.git
+cd macstats
+bash build.sh
+open build/MacStats.app
+
+```
