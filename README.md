@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screenshot.png" alt="MacStats" width="600">
+  <img src="assets/Screenshot_MacStats.png" alt="MacStats" width="600">
 </p>
 
 Lighter. Faster. Simpler.
